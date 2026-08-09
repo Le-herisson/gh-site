@@ -1,0 +1,15 @@
+{
+    "authorized": true,
+    "authorizations": {
+        "files": {
+            "images": false,
+            "misc": false,
+            "scripts": {
+                "modules": true,
+                "other": false
+            },
+            "styles": true
+        }
+    },
+    "authorization_id": "ab80f4ba-3a6b-4f88-95c9-e7143bd7ccc9"
+}

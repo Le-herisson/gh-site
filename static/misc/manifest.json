@@ -1,0 +1,123 @@
+{
+  "short_name": "LHGH",
+  "name": "com.le-herisson.website",
+  "description": "com.le-herisson.website",
+  "icons": [
+    {
+      "src": "/static/img/favicon.png",
+      "type": "image/png",
+      "sizes": "400x400",
+      "purpose": "any"
+    }
+  ],
+  "id": "/?utm_source=pwa&id=1",
+  "start_url": "/?utm_source=pwa",
+  "display": "standalone",
+  "display_override": [
+    "window-control-overlay",
+    "minimal-ui"
+  ],
+  "scope": "/",
+  "theme_color": "#444",
+  "background_color": "#888",
+  "shortcuts": [
+    {
+      "name": "shortcut_name",
+      "short_name": "shortcut_short_name",
+      "description": "shortcut_description",
+      "url": "/s/sc.html?utm_source=pwa&id=0",
+      "icons": [
+        {
+          "src": "/static/img/shortcuts/1.png",
+          "type": "image/png",
+          "sizes": "256x256",
+          "purpose": "any"
+        }
+      ]
+    }
+  ],
+  "file_handlers": [
+    {
+      "action": "/s/fh.html?utm_source=pwa",
+      "accept": {
+        "text/plain": [
+          ".txt",
+          ".b64"
+        ],
+        "text/yt": [
+          ".ytv",
+          ".ytpl",
+          ".ytch"
+        ]
+      }
+    }
+  ],
+  "categories": [
+    "productivity",
+    "utilities",
+    "tech",
+    "developper"
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  },
+  "note_taking": {
+    "new_note_url": "/s/note.html?utm_source=pwa"
+  },
+  "orientation": "portrait",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "alt",
+      "id": "com.example.lhgh"
+    }
+  ],
+  "protocol_handlers": [
+    {
+      "protocol": "web+lhgh",
+      "url": "/?utm_source=proto&d=%s"
+    },
+    {
+      "protocol": "web+lhutils",
+      "url": "/utilities/?utm_source=proto&d=%s"
+    }
+  ],
+  "scope_extensions": [
+    {
+      "type": "origin",
+      "origin": "https://example.com"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/static/img/screenshots/1.png",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "form_factor": "wide",
+      "label": "Home screen showing main navigation and featured content"
+    },
+    {
+      "src": "/static/img/screenshots/2.png",
+      "sizes": "1280x720",
+      "type": "image/webp",
+      "platform": "ios",
+      "label": "Dashboard view displaying key metrics"
+    }
+  ],
+  "share_target": {
+    "action": "/s/st.html?utm_source=pwa",
+    "method": "POST",
+    "enctype": "multipart/form-data",
+    "params": {
+      "title": "name",
+      "text": "description",
+      "url": "link",
+      "files": [
+        {
+          "name": "Text",
+          "accept": ["text/plain", ".txt"]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset='utf-8'>
+    <title>Redirecting ...</title>
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="Redirecting ...">
+    <meta property="og:url" content="/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="le-herisson.github.io">
+    <meta property="og:description" content="Redirecting ...">
+    <meta property="og:image" content="/static/img/favicon.png">
+    <meta property="og:image:width" content="256">
+    <meta property="og:image:height" content="256">
+    <link rel="manifest" href="/static/misc/manifest.json">
+    <link rel="shortcut icon" href="/static/img/favicon.png" type="image/png">
+</head>
+<body>
+    <p>Redirecting ...</p>
+    <script>
+        const _code = 404;
+        let data = {
+            error: true,
+            location: location.href,
+            code: _code,
+            lang: "en"
+        };
+        setTimeout(() => {
+            location.href=`/s?d=${btoa(JSON.stringify(data))}`;
+        }, 250);
+    </script>
+</body>
+</html>

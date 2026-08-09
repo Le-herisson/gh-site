@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset='utf-8'>
+    <title>{{ title }}</title>
+    <meta name="color-scheme" content="dark">
+    <meta name="description" content="{{ description }}">
+    <meta property="og:url" content="{{ url.fullpath.no_ext }}">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{ title }}">
+    <meta property="og:description" content="{{ description }}">
+    <meta property="og:image" content="/static/img/favicon.png">
+    <meta property="og:image:width" content="256">
+    <meta property="og:image:height" content="256">
+    <link rel="manifest" href="/static/misc/manifest.json">
+    <link rel="shortcut icon" href="/static/img/favicon.png" type="image/png">
+</head>
+<body>
+    <script defer type="module" src="/static/script{{ url.fullpath.no_ext }}.js"></script>
+</body>
+</html>
